@@ -46,7 +46,7 @@
 <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" height="40"/>
 </p>
 
-### ☁️ Tools & Platforms
+### ☁️ Tools & Backend
 <p align="center">
 <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" height="40"/>
