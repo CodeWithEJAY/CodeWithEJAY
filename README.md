@@ -6,7 +6,7 @@
  
 ## 👋 About Me
 <p align="center">
-<img src="banner.jpg" width="100%" alt="Erickson Joseph Kristoffer Luna - Aspiring Software Engineer"/>
+<img width="1584" height="396" alt="banner" src="https://github.com/user-attachments/assets/7341e509-6b71-4f05-820c-ec462571bdb0" />
 </p>
  
 - 🎓 2nd Year BS Computer Science Student at *Laguna State Polytechnic University - Los Baños*
