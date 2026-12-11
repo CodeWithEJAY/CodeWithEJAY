@@ -83,7 +83,6 @@
  
 <img src="https://github-readme-stats.vercel.app/api?username=codewithejay&show_icons=true" height="150" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=codewithejay&layout=compact" height="150" />
- 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithejay" />
  
 </div>
