@@ -24,7 +24,7 @@
 | **Design** | Figma, Adobe Photoshop, Canva |
 
 ## Key Achievements:
-- 💻 **Participant – IT Skills Olympics 2026 (Web Design)**
+- 💻 **Participant – IT Skills Olympics 2026 (Web Design Category)**
   - Participated in the *IT Skills Olympics 2026* at University of Makati, showcasing my web design skills, creativity, and front-end development knowledge along with **Mr. Cedrick A. Eusebio**
 
 ## GitHub Stats:
