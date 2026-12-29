@@ -12,6 +12,12 @@
 
 - I am passionate about continuous learning, problem-solving, and creating efficient, user-focused solutions. I am open to opportunities that will help me grow and contribute to the field of software development.
 
+## Organizations
+ 
+- **CO-Lab Organization** - LSPU Los Baños Campus  
+ *Member, Community Involvement Committee* | October 2026 - Present  
+  - Contributed to the planning and execution of community outreach initiatives, technology-focused activities, and engagement programs that encouraged student participation and strengthened community involvement.
+
 ## Tech Stack:
 
 | Category | Technologies |
@@ -24,7 +30,7 @@
 | **Design** | Figma, Adobe Photoshop, Canva |
 
 ## Key Achievements:
-- 💻 **Participant – IT Skills Olympics 2026 (Web Design Category)**
+- **Participant – IT Skills Olympics 2026 (Web Design Category)**
   - Participated in the *IT Skills Olympics 2026* at University of Makati, showcasing my web design skills, creativity, and front-end development knowledge along with **Mr. Cedrick A. Eusebio**
 
 ## GitHub Stats:
