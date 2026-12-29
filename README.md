@@ -12,7 +12,7 @@
 
 - I am passionate about continuous learning, problem-solving, and creating efficient, user-focused solutions. I am open to opportunities that will help me grow and contribute to the field of software development.
 
-## Organizations
+## Organizations:
  
 - **CO-Lab Organization** - LSPU Los Baños Campus  
  *Member, Community Involvement Committee* | October 2026 - Present  
