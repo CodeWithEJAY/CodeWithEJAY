@@ -1,109 +1,56 @@
 <div align="center">
- 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=35&pause=1000&center=true&width=500&lines=Welcome%2C+Developer!;Hello!+I'm+EJAY;Aspiring+Software+Engineer" />
- 
+  <img width="1584" height="396" alt="banner" src="https://github.com/user-attachments/assets/7341e509-6b71-4f05-820c-ec462571bdb0" />
 </div>
- 
-## 👋 About Me
+
 <p align="center">
-<img width="1584" height="396" alt="banner" src="https://github.com/user-attachments/assets/7341e509-6b71-4f05-820c-ec462571bdb0" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&center=true&vCenter=true&width=500&lines=Welcome%2C+Developer!;Hello!+I'm+EJAY;Aspiring+Software+Engineer" alt="Welcome, Developer! Hello! I'm EJAY. Aspiring Software Engineer." />
 </p>
- 
-- 🎓 2nd Year BS Computer Science Student at *Laguna State Polytechnic University - Los Baños*
-- 💻 Aspiring *Full-Stack Developer* and *Software Engineer* 
-- 🛠 *Adobe Photoshop*, *Figma*, *Git*, *Vercel*
-- 📚 Learning *Java*, *Python*, and *C#*
- 
-- I’m passionate about continuous learning, problem-solving, and creating efficient, user-focused solutions. Open to opportunities that will help me grow and contribute in the field of software development.
- 
- 
-## 🔗 Connect With Me
-<p align="center">
-<a href="https://www.linkedin.com/in/ericksonjkpluna?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/></a>
-<a href="https://www.facebook.com/erickson.lunaii"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30"/></a>
-<a href="https://instagram.com/_e.jaykristoffer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30"/></a>
-<a href="https://youtube.com/@ejaykristofferluna4800"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="30"/></a>
-<a href="https://discordapp.com/users/870245101996244992"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" height="30"/></a>
-</p>
- 
- 
-## 💻 Tech Stack
- 
-### 🧩 Programming:
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="40"/>
-</p>
- 
-### 🌐 Frontend:
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" height="40"/>
-<img src="https://reactnative.dev/img/header_logo.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" height="40"/>
-<img src="https://thesvg.org/icons/nativewind/default.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="40"/>
-</p>
- 
-### ☁️ Backend & Databases:
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" height="40"/>
-<img src="https://cdn.simpleicons.org/flask/808080" height="40"/>
-<img src="https://cdn.simpleicons.org/django/44B78B" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" height="40"/>
-</p>
- 
-### 🎨 Design Tools:
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" height="40"/>
-</p>
- 
-### 🛠 Development Tools:
-<p align="center">
-<img src="https://cdn.simpleicons.org/github/808080" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="40"/>
-<img src="https://cdn.simpleicons.org/expo/808080" height="40"/>
-<img src="https://cdn.simpleicons.org/unity/808080" height="40"/>
-<img src="https://cdn.simpleicons.org/vercel/808080" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/netlify/netlify-original.svg" height="40"/>
-</p>
- 
-## 📊 GitHub Stats
+
+## About Me:
+
+- I am a 2nd Year BS Computer Science student at **Laguna State Polytechnic University - Los Baños** and an aspiring Full-Stack Developer and Software Engineer.
+
+- I am passionate about continuous learning, problem-solving, and creating efficient, user-focused solutions. I am open to opportunities that will help me grow and contribute to the field of software development.
+
+## Tech Stack:
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Java, Python, C#, JavaScript, TypeScript |
+| **Frontend** | HTML5, CSS3, React, React Native, Tailwind CSS, NativeWind |
+| **Backend** | Node.js, Spring, Django, Flask, Laravel, PHP |
+| **Databases** | MySQL, PostgreSQL | 
+| **Tools and Platforms** | Git, GitHub, Expo, Unity, Vercel, Netlify, VS Code |
+| **Design** | Figma, Adobe Photoshop, Canva |
+
+## GitHub Stats:
+
 <div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=codewithejay&show_icons=true" height="150" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=codewithejay&layout=compact" height="150" alt="Top languages" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithejay" alt="GitHub streak" />
+</div>
 
-<img src="https://github-stats-extended.vercel.app/api?username=codewithejay&show_icons=true" height="150" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=codewithejay&layout=compact" height="150" />
+## Currently Listening:
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=codewithejay" />
-
-</div> 
- 
-## 🎧 Currently Listening
-<div align="center">
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlhxmezkmp6m57mjqaanxiwc24&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlhxmezkmp6m57mjqaanxiwc24&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zlhxmezkmp6m57mjqaanxiwc24&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Spotify now playing" />
   </a>
 </p>
+
+## Connect With Me
  
-</div>
- 
- 
-## 👀 Profile Views
+<p align="center">
+  <a href="https://www.linkedin.com/in/ericksonjkpluna?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="26" alt="LinkedIn" /></a> &nbsp;&nbsp;
+  <a href="https://www.facebook.com/erickson.lunaii"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="26" alt="Facebook" /></a> &nbsp;&nbsp;
+  <a href="https://instagram.com/_e.jaykristoffer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="26" alt="Instagram" /></a> &nbsp;&nbsp;
+  <a href="https://youtube.com/@ejaykristofferluna4800"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="26" alt="YouTube" /></a> &nbsp;&nbsp;
+  <a href="https://discordapp.com/users/870245101996244992"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" height="26" alt="Discord" /></a>
+</p>
+
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=CodeWithEJAY&label=Profile%20views&color=0e75b6&style=flat" />
-</div>
- 
- 
-<div align="center">
-✨ Building scalable web apps, learning daily, and leveling up one commit at a time. ✨
+  <img src="https://komarev.com/ghpvc/?username=CodeWithEJAY&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <p><i>Building scalable web apps, learning daily, and leveling up one commit at a time.</i></p>
 </div>
