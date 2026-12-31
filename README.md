@@ -33,7 +33,7 @@
 - **Participant – IT Skills Olympics 2026 (Web Design Category)**
   - Participated in the *IT Skills Olympics 2026* at University of Makati, showcasing my web design skills, creativity, and front-end development knowledge along with **Mr. Cedrick A. Eusebio**
 
-## GitHub Stats:
+## Statistics:
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=codewithejay&show_icons=true" height="150" alt="GitHub stats" />
@@ -50,7 +50,7 @@
   </a>
 </p>
 
-## Connect With Me
+## Connect With Me:
  
 <p align="center">
   <a href="https://www.linkedin.com/in/ericksonjkpluna?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="26" alt="LinkedIn" /></a> &nbsp;&nbsp;
@@ -62,5 +62,5 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=CodeWithEJAY&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <p><i>Building scalable web apps, learning daily, and leveling up one commit at a time.</i></p>
+  <p><i>Thanks for visiting my profile.</i></p>
 </div>
